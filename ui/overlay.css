@@ -1,0 +1,27 @@
+#lockdown-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.lockdown-content h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#lockdown-timer {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ff4757;
+}
